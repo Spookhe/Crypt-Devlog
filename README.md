@@ -4,7 +4,7 @@
 
 Crypt is a first-person magic-caster roguelite where players explore procedurally generated dungeons, fight enemies, and collect loot. My main responsibilities on the project are the Enemy Design, AI, Hub Environment, And the Music composition.
 
-<video src="Devlog.mp4" controls width="100%"></video>
+<video src="https://media.githubusercontent.com/media/spookhe/Crypt-Devlog/main/Devlog.mp4" controls width="100%"></video>
 
 [Can't see the video? Open it here.](Devlog.mp4)
 
